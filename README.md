@@ -60,7 +60,7 @@ identification.
   paging, so infinite scroll never repeats or skips plants.
 - **Accessibility:** keyboard alternatives to drag-and-drop, screen-reader announcements and
   reduced-motion support.
-- **Testing:** about 500 backend tests and 125 frontend tests. Tests never call outside services:
+- **Testing:** about 743 tests (529 xUnit, 151 Vitest, 63 Playwright). Tests never call outside services:
   they use fake providers and saved or constructed sample responses.
 
 ## How I built it
